@@ -1,0 +1,5 @@
+{
+  "buildCommand": "pnpm --filter open-codesign-website build",
+  "outputDirectory": "website/.vitepress/dist",
+  "installCommand": "corepack enable && pnpm install --frozen-lockfile"
+}

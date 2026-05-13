@@ -2,8 +2,8 @@ import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'vitepress';
 import rootPkg from '../../package.json' with { type: 'json' };
 
-const SITE_ORIGIN = 'https://opencoworkai.github.io';
-const SITE_BASE = '/open-codesign/';
+const SITE_ORIGIN = process.env.VITE_SITE_ORIGIN ?? 'https://opencoworkai.github.io';
+const SITE_BASE = process.env.VITE_SITE_BASE ?? '/open-codesign/';
 const SITE_URL = `${SITE_ORIGIN}${SITE_BASE}`;
 const REPOSITORY_URL = 'https://github.com/OpenCoworkAI/open-codesign';
 const ORGANIZATION_URL = 'https://github.com/OpenCoworkAI';
